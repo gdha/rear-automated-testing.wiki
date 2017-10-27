@@ -4,7 +4,7 @@
 [rear-2.2-5.el7.x86_64.rpm](download.opensuse.org/repositories/Archiving:/Backup:/Rear/CentOS_7/x86_64/rear-2.2-5.el7.x86_64.rpm) with `BACKUP=NETFS` and `BACKUP=BAREOS`
 
 ## Ubuntu 14.04 (trusty)
-[rear_2.2+dfsg-2_amd64.deb](launchpadlibrarian.net/334198471/rear_2.2+dfsg-2_amd64.deb) with `BACKUP=BAREOS`
+[rear_2.2+dfsg-2_amd64.deb](http://launchpadlibrarian.net/334198471/rear_2.2+dfsg-2_amd64.deb) with `BACKUP=BAREOS`
 
 ReaR version that will be tested is:
 
@@ -39,7 +39,7 @@ Content of `/etc/rear/local.conf` is:
     SSH_ROOT_PASSWORD="vagrant"
 
 
-[rear_2.2_amd64.deb](download.opensuse.org/repositories/Archiving:/Backup:/Rear/xUbuntu_14.04/amd64/rear_2.2_amd64.deb)  with `BACKUP=BAREOS`
+[rear_2.2_amd64.deb](http://download.opensuse.org/repositories/Archiving:/Backup:/Rear/xUbuntu_14.04/amd64/rear_2.2_amd64.deb)  with `BACKUP=BAREOS`
 
 ReaR version that will be tested is:
 
@@ -75,7 +75,7 @@ Content of `/etc/rear/local.conf` is:
 
 
 ## Ubuntu 16.04
-[rear_2.2+dfsg-2_amd64.deb](launchpadlibrarian.net/334198471/rear_2.2+dfsg-2_amd64.deb) with `BACKUP=BAREOS`
+[rear_2.2+dfsg-2_amd64.deb](http://launchpadlibrarian.net/334198471/rear_2.2+dfsg-2_amd64.deb) with `BACKUP=BAREOS`
 
 
 
